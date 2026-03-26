@@ -1,0 +1,13 @@
+.DS_Store
+
+.venv/
+dist/
+.eggs/
+*.egg-info/
+*.pyc
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+coverage.xml
+.coverage
